@@ -1,0 +1,34 @@
+---
+title: Systems & Art Lab
+nav: lab
+---
+        <h2>// Firmware Integration, Systems Lab &amp; Visual Art</h2>
+        <p>Beyond technical writing, I engineer custom hardware pipelines, modify embedded firmware, and create visual art.</p>
+
+        <div class="card-grid">
+          <div class="sample-card">
+            <div class="sample-meta">ANALOG VIDEO ENGINEERING // LINUX WORKSTATION</div>
+            <h3>15kHz Analog CRT Output Pipeline ("Halcyon")</h3>
+            <p>
+              Engineered a dual-GPU Linux workstation pairing an AMD Radeon RX 7900 XT render card with a dedicated display GPU feeding an Olympus OEV-203 PVM via a VGA2SCART sync combiner. Wrote custom Python scripts to generate 2560x240 and 2560x288 super-resolution EDID binaries.
+            </p>
+            <a href="https://github.com/Jess-Is-AFK/dotfiles" class="btn-link" target="_blank">Explore Dotfiles Repository &rarr;</a>
+          </div>
+
+          <div class="sample-card">
+            <div class="sample-meta">EMBEDDED ANDROID &amp; FLASHCART FIRMWARE</div>
+            <h3>E-Ink Smartphone Custom Kernel &amp; Legacy Handheld Integration</h3>
+            <p>
+              Compiled custom device trees and flashed modified LineageOS firmware images onto Snapdragon-powered e-ink hardware (Hisense A9) using CRB Android Kitchen, alongside configuring custom YSMenu firmware environments for legacy DS flashcart hardware.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-section">
+          <h2>// Visual Art &amp; Hardware Gallery</h2>
+          <p>Dynamically generated from <code>assets/art/</code>. Drop any image into the folder (with an optional <code>.txt</code> sidecar for custom tags and descriptions) and run <code>python3 build.py</code>.</p>
+
+          <div class="gallery-grid">
+{{art_gallery}}
+          </div>
+        </div>

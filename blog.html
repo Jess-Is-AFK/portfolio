@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="latte">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Log & Blog // Jess Keeler</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+
+<!-- Lynx & Text-Mode Browser Accessibility Skip Link -->
+<a href="#main-content" class="skip-link">[Skip to Main Content]</a>
+
+<div class="site-wrapper bevel-out">
+  <div class="title-bar" aria-hidden="true">
+    <span>JESS_KEELER_PORTFOLIO.EXE — [<span id="win-theme-label">Catppuccin Latte</span> // Node #042]</span>
+    <div class="title-bar-controls">
+      <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between Catppuccin Latte (Light) and Mocha (Dark)">◑ Theme: Latte / Mocha</button>
+      <div class="win-btn bevel-out">_</div>
+      <div class="win-btn bevel-out">□</div>
+      <div class="win-btn bevel-out">×</div>
+    </div>
+  </div>
+
+  <header class="header-banner">
+    <div>
+      <h1 class="site-title">JESS KEELER</h1>
+      <p class="site-subtitle">Technical Communicator // Firmware &amp; Systems Specialist // Visual Artist</p>
+    </div>
+    <div class="status-ticker">
+      STATUS: ONLINE | HOST: HALCYON.LOCAL | THEME: <span id="theme-ticker">CTP_LATTE</span>
+    </div>
+  </header>
+
+  <nav class="navbar" aria-label="Main Navigation">
+    <a href="index.html" class="nav-tab ">01_Home.htm</a>
+    <a href="blog.html" class="nav-tab active">02_Blog.htm</a>
+    <a href="resume.html" class="nav-tab ">03_Resume.htm</a>
+    <a href="samples.html" class="nav-tab ">04_Writing_Samples.htm</a>
+    <a href="lab.html" class="nav-tab ">05_Systems_&_Art.htm</a>
+  </nav>
+
+  <div class="workspace">
+    <aside class="sidebar" aria-label="System Specifications and Webring Badges">
+      <div class="widget bevel-out">
+        <div class="widget-title">System Specs</div>
+        <ul class="status-list">
+          <li><strong>Role:</strong> Tech Writer &amp; SysAdmin</li>
+          <li><strong>Degree:</strong> B.S. Tech Comm (UNT)</li>
+          <li><strong>Certs:</strong> CompTIA A+, Server+</li>
+          <li><strong>Docs:</strong> DITA XML, Markdown, Docs-as-Code</li>
+          <li><strong>OS:</strong> Linux (ZFS / Wayland) &amp; macOS</li>
+        </ul>
+      </div>
+
+      <div class="widget bevel-out">
+        <div class="widget-title">88x31 Badges</div>
+        <div class="badge-grid">
+          <div class="micro-badge b-dita">DITA XML<br>AUTHOR</div>
+          <div class="micro-badge b-linux">UNIX / LINUX<br>TERMINAL</div>
+          <div class="micro-badge b-crt">15kHz CRT<br>SIGNAL LAB</div>
+          <div class="micro-badge b-html">LYNX &amp; W3C<br>FRIENDLY</div>
+        </div>
+      </div>
+
+      <div class="widget bevel-out">
+        <div class="widget-title">Contact Node</div>
+        <ul class="status-list">
+          <li><strong>GitHub:</strong> <a href="https://github.com/Jess-Is-AFK" target="_blank">Jess-Is-AFK</a></li>
+          <li><strong>Location:</strong> North Texas</li>
+          <li><strong>Availability:</strong> Freelance &amp; Full-Time</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main id="main-content" class="content-pane bevel-in">
+      <section>
+<h2>// Dev Log, Technical Notes &amp; Webring Dispatches</h2>
+        <p>Chronological notes on technical communication, 15kHz CRT display pipelines, Linux kernel tinkering, and coursework. Automatically sorted newest-first from <code>src/blog/*.md</code>.</p>
+
+        <div class="blog-grid">
+          <article class="blog-card bevel-out">
+            <div class="blog-card-thumb">
+              <a href="blog/2026-11-12-building-this-webring-portfolio.html" style="display:block; width:100%; height:100%;">
+                <img src="assets/blog/crt-terminal-post.svg" alt="Cover image for Building a Lynx-Friendly Web 1.0/2.0 Portfolio with Python &amp; Catppuccin" loading="lazy">
+              </a>
+            </div>
+            <div class="blog-card-body">
+              <div>
+                <div class="blog-card-header">
+                  <span class="sample-meta" style="margin:0;">DOCS-AS-CODE // WEB DEV</span>
+                  <time class="blog-date">&#128197; 2026-11-12 10:56 CST</time>
+                </div>
+                <h3 class="blog-title"><a href="blog/2026-11-12-building-this-webring-portfolio.html" style="text-decoration:none;">Building a Lynx-Friendly Web 1.0/2.0 Portfolio with Python &amp; Catppuccin</a></h3>
+                <p class="blog-desc">Why I ditched heavy JavaScript frameworks and site builders in favor of a zero-dependency Python static generator, Pandoc .docx/DITA pipelines, and Catppuccin Latte/Mocha styling.</p>
+              </div>
+              <div>
+                <a href="blog/2026-11-12-building-this-webring-portfolio.html" class="btn-link">Open Blog Post &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="webring-footer bevel-out">
+    <div>
+      &copy; 2026 Jess Keeler. Built with static templates (`build.py`) &amp; Catppuccin CSS.
+    </div>
+    <div class="webring-nav">
+      <a href="#prev">&laquo; Prev</a> |
+      <span>[ TechComm &amp; Tinkering Webring ]</span> |
+      <a href="#random">Random</a> |
+      <a href="#next">Next &raquo;</a>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>

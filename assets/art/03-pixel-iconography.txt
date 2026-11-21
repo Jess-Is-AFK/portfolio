@@ -1,0 +1,3 @@
+title: 1-Bit & 16-Bit Iconography
+tag: PIXEL ART & UI
+desc: Low-resolution sprite work, custom Waybar glyphs, and e-ink display UI studies.

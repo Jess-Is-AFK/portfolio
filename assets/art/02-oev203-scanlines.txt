@@ -1,0 +1,3 @@
+title: OEV-203 240p Phosphors
+tag: CRT PHOTOGRAPHY
+desc: Macro photography of native 15kHz RGB aperture grille scanlines driven by custom Linux EDIDs.
